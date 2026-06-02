@@ -1,0 +1,18 @@
+{
+  "name": "NP Koko Endpoint",
+  "slug": "np-koko-endpoint",
+  "version": "0.1.0",
+  "download_url": "https://github.com/alain2907/np-koko-endpoint-public/releases/download/v0.1.0/np-koko-endpoint.zip",
+  "requires": "5.8",
+  "tested": "6.7",
+  "requires_php": "7.4",
+  "author": "newpod",
+  "author_homepage": "https://gastronoom.fr",
+  "homepage": "https://github.com/alain2907/np-koko-endpoint-public",
+  "last_updated": "2026-06-02 00:00:00",
+  "sections": {
+    "description": "Endpoint REST réseau exposant le top des URLs par pageviews Koko Analytics. Namespace dynamique <site_slug>/v1 (isolation cross-install), lecture manage_options (App Password), agrégation $wpdb->prefix dynamique. Brique mutualisée newpod, industrialisée depuis le pattern site-spécifique 2026-05-27.",
+    "changelog": "<h4>0.1.0</h4><ul><li>Industrialisation de l'endpoint koko/top en plugin réseau standard.</li><li>Namespace dynamique <site_slug>/v1 via filter np_aff_site_slug (mu-plugin config réseau).</li><li>$wpdb->prefix dynamique (zéro préfixe hardcodé).</li><li>plugin-update-checker Yahnis Elsts v5.7 wired (auto-update fleet).</li></ul>",
+    "installation": "Upload via WP admin ou cp/wget réseau. Auto-update activé via plugin-update-checker (Yahnis Elsts v5.7) pointant sur ce manifest. Voir INSTALL.md pour le fetch vendor pré-déploiement."
+  }
+}
